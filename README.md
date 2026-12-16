@@ -59,6 +59,14 @@ Clarify constraints early, separate fast paths from async AI layers, validate wi
 
 ---
 
+### Contributions
+
+**395 contributions in the last year** &nbsp;·&nbsp; `98% Commits` &nbsp;·&nbsp; `2% Pull Requests` &nbsp;·&nbsp; `18 active repositories`
+
+<img src="https://ghchart.rshah.org/10B981/Parvagaglani" width="100%" alt="Parva Gaglani GitHub Contribution Graph" />
+
+---
+
 ### Experience & Education
 
 | | Role / Program | Organization | Period | Highlights |
