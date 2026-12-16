@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 248" width="380" height="248" role="img" aria-label="Parva Gaglani Engineering Spec">
+  <defs>
+    <clipPath id="specClipLight"><rect x="0.5" y="0.5" width="379" height="247" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#specClipLight)">
+    <rect x="0.5" y="0.5" width="379" height="247" rx="10" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="380" height="36" fill="#F6F8FA"/>
+  </g>
+  <rect x="0.5" y="0.5" width="379" height="247" rx="10" fill="none" stroke="#D0D7DE" stroke-width="1"/>
+  <line x1="0" y1="36" x2="380" y2="36" stroke="#D0D7DE" stroke-width="1"/>
+  <circle cx="18" cy="18" r="3.5" fill="#059669"/>
+  <text x="29" y="22" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1F2328">parva.spec</text>
+  <text x="362" y="22" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#57606A">real metrics</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    <text x="18" y="64" fill="#57606A">leetcode</text>
+    <text x="362" y="64" text-anchor="end" font-weight="600" fill="#1F2328">100+ problems solved</text>
+    <line x1="18" y1="77" x2="362" y2="77" stroke="#EAEEF2" stroke-width="1"/>
+    <text x="18" y="99" fill="#57606A">projects</text>
+    <text x="362" y="99" text-anchor="end" font-weight="600" fill="#1F2328">3 major systems built</text>
+    <line x1="18" y1="112" x2="362" y2="112" stroke="#EAEEF2" stroke-width="1"/>
+    <text x="18" y="134" fill="#57606A">hackathon</text>
+    <text x="362" y="134" text-anchor="end" font-weight="600" fill="#0284C7">2x Winner · IET 2024</text>
+    <line x1="18" y1="147" x2="362" y2="147" stroke="#EAEEF2" stroke-width="1"/>
+    <text x="18" y="169" fill="#57606A">calai_goal</text>
+    <text x="362" y="169" text-anchor="end" font-weight="600" fill="#059669">40% cost reduction</text>
+    <line x1="18" y1="182" x2="362" y2="182" stroke="#EAEEF2" stroke-width="1"/>
+    <text x="18" y="204" fill="#57606A">experience</text>
+    <text x="362" y="204" text-anchor="end" fill="#24292F">Extern @ Accenture</text>
+    <line x1="18" y1="217" x2="362" y2="217" stroke="#EAEEF2" stroke-width="1"/>
+    <text x="18" y="236" fill="#57606A">education</text>
+    <text x="362" y="236" text-anchor="end" fill="#24292F">NMIMS · 3.84/4.0 CGPA</text>
+  </g>
+</svg>
