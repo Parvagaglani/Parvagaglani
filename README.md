@@ -35,6 +35,16 @@ Clarify constraints early, separate fast paths from async AI layers, validate wi
 
 ---
 
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg" />
+  <img alt="395 contributions in the last year" src="./assets/contributions-dark.svg" width="100%" />
+</picture>
+
+---
+
 ### Selected Work
 
 #### 01 &nbsp;/&nbsp; Sentinel-DPI — AI-Powered Network Security & Policy Engine
@@ -56,14 +66,6 @@ Clarify constraints early, separate fast paths from async AI layers, validate wi
 - Designed a planned AI-based crop and scheme recommendation engine for personalized guidance.
 
 > **2x Hackathon Winner & 2nd Runner-Up — IET Hackathon 2024:** Built an interactive edutainment platform tailored for neurodivergent students (ADHD) using React, JavaScript, Bootstrap, HTML/CSS, and the Gemini API.
-
----
-
-### Contributions
-
-**395 contributions in the last year** &nbsp;·&nbsp; `98% Commits` &nbsp;·&nbsp; `2% Pull Requests` &nbsp;·&nbsp; `18 active repositories`
-
-<img src="https://ghchart.rshah.org/10B981/Parvagaglani" width="100%" alt="Parva Gaglani GitHub Contribution Graph" />
 
 ---
 
