@@ -83,7 +83,7 @@ Clarify constraints early, separate fast paths from async AI layers, validate wi
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,js,spring,flask,kafka,mysql,mongodb,aws,docker,jenkins,git&theme=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,python,js,spring,flask,kafka,mysql,mongodb,aws,docker,jenkins,git&theme=light" />
-  <img height="32" alt="Tech Stack: Java, Python, JavaScript, Spring, Flask, Kafka, MySQL, MongoDB, AWS, Docker, Jenkins, Git" src="https://skillicons.dev/icons?i=java,python,js,spring,flask,kafka,mysql,mongodb,aws,docker,jenkins,git&theme=dark" />
+  <img alt="Tech Stack: Java, Python, JavaScript, Spring, Flask, Kafka, MySQL, MongoDB, AWS, Docker, Jenkins, Git" src="https://skillicons.dev/icons?i=java,python,js,spring,flask,kafka,mysql,mongodb,aws,docker,jenkins,git&theme=dark" />
 </picture>
 
 <br/><br/>
