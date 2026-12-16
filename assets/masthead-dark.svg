@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="880" height="184" role="img" aria-label="Parva Gaglani — Full Stack Developer and Full Stack + AI Engineer">
+  <defs>
+    <linearGradient id="accentDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="ruleFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#30363D"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="183" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <g stroke="#21262D" stroke-width="1" fill="none">
+    <path d="M620,0 L620,184"/>
+    <path d="M700,0 L700,184"/>
+    <path d="M780,0 L780,184"/>
+    <path d="M620,60 L880,60"/>
+    <path d="M620,124 L880,124"/>
+    <circle cx="700" cy="60" r="3" fill="#30363D"/>
+    <circle cx="780" cy="124" r="3" fill="#10B981" stroke="none"/>
+    <path d="M700,60 L780,60 L780,124" stroke="#30363D" stroke-dasharray="3 3"/>
+  </g>
+  <rect x="32" y="32" width="44" height="44" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+  <rect x="32" y="42" width="3" height="24" rx="1.5" fill="url(#accentDark)"/>
+  <text x="55" y="60" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#F0F6FC">PG</text>
+  <text x="94" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#F0F6FC">Parva Gaglani</text>
+  <text x="94" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#8B949E">Full Stack Developer  /  Full Stack + AI Engineer</text>
+  <line x1="32" y1="104" x2="600" y2="104" stroke="url(#ruleFade)" stroke-width="1"/>
+  <text x="32" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#C9D1D9">Java, Python, Spring Boot &amp; LLM APIs  —  building resilient systems from problem to ship.</text>
+  <text x="32" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8B949E">NMIMS Mumbai · B.Tech CE (Expected May 2028) · CGPA 3.84/4.0</text>
+  <text x="848" y="159" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8B949E">Mumbai, Maharashtra</text>
+</svg>
