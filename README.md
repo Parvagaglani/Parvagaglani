@@ -80,13 +80,20 @@ Clarify constraints early, separate fast paths from async AI layers, validate wi
 
 ### Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,js,spring,flask,kafka,mysql,mongodb,aws,docker,jenkins,git&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,python,js,spring,flask,kafka,mysql,mongodb,aws,docker,jenkins,git&theme=light" />
-  <img alt="Tech Stack: Java, Python, JavaScript, Spring, Flask, Kafka, MySQL, MongoDB, AWS, Docker, Jenkins, Git" src="https://skillicons.dev/icons?i=java,python,js,spring,flask,kafka,mysql,mongodb,aws,docker,jenkins,git&theme=dark" />
-</picture>
-
-<br/><br/>
+<p>
+  <img width="36" height="36" alt="Java" title="Java" src="https://skillicons.dev/icons?i=java" />&nbsp;
+  <img width="36" height="36" alt="Python" title="Python" src="https://skillicons.dev/icons?i=python" />&nbsp;
+  <img width="36" height="36" alt="JavaScript" title="JavaScript" src="https://skillicons.dev/icons?i=js" />&nbsp;
+  <img width="36" height="36" alt="Spring Boot" title="Spring Boot" src="https://skillicons.dev/icons?i=spring" />&nbsp;
+  <img width="36" height="36" alt="Flask" title="Flask" src="https://skillicons.dev/icons?i=flask" />&nbsp;
+  <img width="36" height="36" alt="Kafka" title="Kafka" src="https://skillicons.dev/icons?i=kafka" />&nbsp;
+  <img width="36" height="36" alt="MySQL" title="MySQL" src="https://skillicons.dev/icons?i=mysql" />&nbsp;
+  <img width="36" height="36" alt="MongoDB" title="MongoDB" src="https://skillicons.dev/icons?i=mongodb" />&nbsp;
+  <img width="36" height="36" alt="AWS" title="AWS" src="https://skillicons.dev/icons?i=aws" />&nbsp;
+  <img width="36" height="36" alt="Docker" title="Docker" src="https://skillicons.dev/icons?i=docker" />&nbsp;
+  <img width="36" height="36" alt="Jenkins" title="Jenkins" src="https://skillicons.dev/icons?i=jenkins" />&nbsp;
+  <img width="36" height="36" alt="Git" title="Git" src="https://skillicons.dev/icons?i=git" />
+</p>
 
 - **Languages:** Java · JavaScript · Python *(learning for AI/ML)* · HTML5 · CSS
 - **Backend & AI:** Spring Boot · Spring MVC · Spring Security · Hibernate · JPA · Flask · Kafka · REST APIs · LLM APIs
